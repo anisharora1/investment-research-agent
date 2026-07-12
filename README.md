@@ -4,6 +4,13 @@ An AI agent that takes a company name, researches it using live web search, and 
 
 ---
 
+> [!IMPORTANT]
+> **Submission Deliverables:**
+> - **Zip Folder Link of the Assignment:** [https://github.com/Sandeep-P1/investment-research-agent/archive/refs/heads/main.zip](https://github.com/Sandeep-P1/investment-research-agent/archive/refs/heads/main.zip)
+> - **LLM Chat Session Transcript/Logs:** [https://claude.ai/share/1a9852e6-e0c5-457e-b46a-675d768868bd](https://claude.ai/share/1a9852e6-e0c5-457e-b46a-675d768868bd)
+
+---
+
 ## Overview
 
 This project is a full-stack AI agent that:
@@ -213,7 +220,43 @@ investment-research-agent/
 
 **What to watch:** whether profitability holds long-term, Blinkit's continued growth, competitive pressure in food/grocery delivery, and growth of other segments like Hyperpure so the business isn't over-reliant on one segment.
 
-*(Add 2–3 more example runs here with companies of your choice before submitting — e.g. one clear "Invest" and one clear "Pass" case, to show the agent isn't biased toward one answer.)*
+### Tesla
+
+**Verdict:** Pass — Confidence: 55%
+
+**Key takeaway:** Tesla is highly profitable per vehicle compared to its competitors, but it is currently undergoing a massive, high-risk transition toward self-driving cars (Robotaxis) and humanoid robots (Optimus), while its stock trades at a very high valuation.
+
+**Strengths:**
+- Strong financial position with a low debt-to-equity ratio of 0.19, indicating low debt compared to what the company owns.
+- Highly profitable per vehicle, generating over $20,000 in profit per car while many competitors are losing money on their electric vehicles.
+- Delivering strong vehicle counts, with Q2 2026 delivery numbers exceeding Wall Street expectations.
+
+**Risks:**
+- The company is pivoting away from its core business by ending production of its premium Model S and Model X vehicles to focus on robotics and autonomy.
+- Massive, capital-intensive bets: Tesla is planning over $25 billion in capital expenditures to fund Robotaxi infrastructure and Optimus assembly lines, which may take years to pay off.
+- The stock trades at a very high valuation, meaning any delays in their self-driving or robotics plans could lead to a sharp decline in stock price.
+
+**What to watch:** The progress and launch of their Robotaxi network, the production scaling of the Optimus robot (aiming for up to 1 million units per year), and overall electric vehicle sales margins as competition intensifies.
+
+---
+
+### Netflix
+
+**Verdict:** Invest — Confidence: 82%
+
+**Key takeaway:** Netflix remains the undisputed leader in video streaming, with accelerating revenue, expanding profit margins, and a fast-growing advertising business.
+
+**Strengths:**
+- Strong growth: Revenue grew 16% year-over-year to $45 billion, with the total subscriber base exceeding 325 million global users.
+- Expanding profitability: Operating margins increased to 29.5% and are projected to reach 31.5% in 2026, showing excellent cost management.
+- Diversified revenue: Their new ad-supported subscription tier has already grown to represent 3% of total revenues, offering a new path for growth.
+- Powerful content library: Continued ability to produce massive cultural hits and franchise sequels (e.g., *Enola Holmes 3*) that keep users subscribed.
+
+**Risks:**
+- Intense competition: Traditional media conglomerates like Disney (Disney+/Hulu) and tech giants like Amazon and Apple are spending heavily to win subscribers.
+- Maturing market: Domestic subscriber growth in mature markets like the US is slowing, putting more pressure on international markets and ad revenues.
+
+**What to watch:** The growth of the ad-supported tier as a percentage of total revenue, subscription growth in international markets, and content spending efficiency compared to competitors.
 
 ---
 
