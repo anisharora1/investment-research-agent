@@ -6,7 +6,7 @@ An AI agent that takes a company name, researches it using live web search, and 
 
 > [!IMPORTANT]
 > **Submission Deliverables:**
-> - **Zip Folder Link of the Assignment:** [https://github.com/Sandeep-P1/investment-research-agent/archive/refs/heads/main.zip](https://github.com/Sandeep-P1/investment-research-agent/archive/refs/heads/main.zip)
+> - **Zip Folder Link of the Assignment:** [https://drive.google.com/drive/folders/1EbZPzF9TlddvPvFfJIt7uBz6tYzWLS86?usp=sharing](https://drive.google.com/drive/folders/1EbZPzF9TlddvPvFfJIt7uBz6tYzWLS86?usp=sharing)
 > - **LLM Chat Session Transcript/Logs:** [https://claude.ai/share/1a9852e6-e0c5-457e-b46a-675d768868bd](https://claude.ai/share/1a9852e6-e0c5-457e-b46a-675d768868bd)
 
 ---
